@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/pcg-public-integrity.yml"
+      - "index.html"
+      - "index.html"
       - "scripts/**"
       - "tests/**"
       - "*.md"
