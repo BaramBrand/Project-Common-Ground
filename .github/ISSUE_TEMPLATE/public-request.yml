@@ -1,0 +1,57 @@
+name: Public request or site feedback
+description: For Project COMMON GROUND, public research collaboration, governance, accessibility or public directory feedback.
+title: "[Public request]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public submission notice**
+
+        This issue is public and may be indexed. Use this form only for Project COMMON GROUND or feedback about the public project directory. It is not the private SSC engineering support desk.
+
+        Do not include passwords, API keys, private business records, personal health information, customer data or confidential project material.
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request category
+      description: Select the category that best fits your request.
+      options:
+        - Research or collaboration proposal
+        - Ethics, governance or policy question
+        - Public website or accessibility feedback
+        - Public repository issue
+        - Other public-interest request
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: Short summary
+      description: One sentence describing the request.
+      placeholder: A concise, non-sensitive summary
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Explain the request, context and expected outcome. Keep it public and non-sensitive.
+      placeholder: What are you requesting, and why?
+    validations:
+      required: true
+  - type: input
+    id: public_reference
+    attributes:
+      label: Relevant public link (optional)
+      description: Link to a public page, paper or repository relevant to the request.
+      placeholder: https://example.org/public-resource
+    validations:
+      required: false
+  - type: checkboxes
+    id: public_notice
+    attributes:
+      label: Public submission confirmation
+      options:
+        - label: I understand this issue is public and I have not included secrets, confidential information or sensitive personal data.
+          required: true
