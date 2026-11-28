@@ -69,7 +69,7 @@ class ProjectIntegrityTests(unittest.TestCase):
     def test_capacity_allocation_is_40_40_10_10_and_partners_are_equal(self):
         import re
         content = (self.root / "OPERATING-CAPACITY.md").read_text(encoding="utf-8")
-        values = [int(v) for v in re.findall(r"(?m)^- \\*\\*(\\d+)%", content)]
+        values = [int(v) for v in re.findall(r"(?m)^- \*\*(\d+)%", content)]
         self.assertEqual(values, [40, 40, 10, 10])
         self.assertEqual(sum(values), 100)
         self.assertEqual(values[0], values[1])
@@ -84,10 +84,10 @@ class ProjectIntegrityTests(unittest.TestCase):
     def test_homepage_states_coordinated_allocation_and_equal_partner_split(self):
         html = (self.root / "index.html").read_text(encoding="utf-8")
         for phrase in (
-            "45% Signal-Sense-Command (SSC)",
-            "45% Project COMMON GROUND (PCG)",
+            "40% Signal-Sense-Command (SSC)",
+            "40% Project COMMON GROUND (PCG)",
             "10% Revenue Foundry (RF)",
-            "50% of the 90% SSC/PCG non-commercial work pool",
+            "50% of the combined 80% SSC/PCG work pool",
             "not yet instrumented or enforceably allocated",
         ):
             self.assertIn(phrase, html)
