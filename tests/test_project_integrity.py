@@ -81,6 +81,14 @@ class ProjectIntegrityTests(unittest.TestCase):
         self.assertIn('<a class="skip-link" href="#home">Skip to main content</a>', html)
         self.assertIn(":focus-visible", html)
 
+    def test_dark_surface_links_have_visible_focus_and_readable_hover(self):
+        html = (self.root / "index.html").read_text(encoding="utf-8")
+        self.assertIn('<main id="home" tabindex="-1">', html)
+        self.assertIn(".top a:focus-visible,.hero a:focus-visible,footer a:focus-visible", html)
+        self.assertIn("outline:3px solid #fffefa", html)
+        self.assertIn(".brand:hover,.btn:hover{color:#fff}", html)
+        self.assertIn(".btn.primary:hover{color:#183b33}", html)
+
     def test_homepage_states_coordinated_allocation_and_equal_partner_split(self):
         html = (self.root / "index.html").read_text(encoding="utf-8")
         for phrase in (
