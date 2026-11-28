@@ -62,9 +62,19 @@ class ProjectIntegrityTests(unittest.TestCase):
                 source = self.root / name
                 (root / name).write_text(source.read_text(encoding="utf-8"), encoding="utf-8")
             path = root / "OPERATING-CAPACITY.md"
-            path.write_text(path.read_text(encoding="utf-8").replace("10% Revenue Foundry", "20% Revenue Foundry"), encoding="utf-8")
+            path.write_text(path.read_text(encoding="utf-8").replace("10% shared reserve", "20% shared reserve"), encoding="utf-8")
             errors = validate_repository(root)
             self.assertTrue(any("OPERATING-CAPACITY.md" in error for error in errors))
+
+    def test_capacity_allocation_is_40_40_10_10_and_partners_are_equal(self):
+        import re
+        content = (self.root / "OPERATING-CAPACITY.md").read_text(encoding="utf-8")
+        values = [int(v) for v in re.findall(r"(?m)^- \\*\\*(\\d+)%", content)]
+        self.assertEqual(values, [40, 40, 10, 10])
+        self.assertEqual(sum(values), 100)
+        self.assertEqual(values[0], values[1])
+        self.assertIn("combined 80% work pool", content)
+        self.assertIn("paper/simulation-only", content)
 
     def test_homepage_has_skip_link_and_visible_keyboard_focus(self):
         html = (self.root / "index.html").read_text(encoding="utf-8")
