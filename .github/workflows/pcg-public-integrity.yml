@@ -6,7 +6,6 @@ on:
     paths:
       - ".github/workflows/pcg-public-integrity.yml"
       - "index.html"
-      - "index.html"
       - "scripts/**"
       - "tests/**"
       - "*.md"
@@ -16,6 +15,7 @@ on:
       - docs/capacity-allocation-clarification-2026-11-26
     paths:
       - ".github/workflows/pcg-public-integrity.yml"
+      - "index.html"
       - "scripts/**"
       - "tests/**"
       - "*.md"
