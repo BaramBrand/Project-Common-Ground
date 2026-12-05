@@ -7,16 +7,15 @@
 
 The coordinated discretionary work-capacity target is:
 
-- **40% Signal-Sense-Command (SSC):** engineering, secure orchestration, build and continuity infrastructure.
-- **40% Project COMMON GROUND (PCG):** independent research, ethics, governance, education and public-interest collaboration.
+- **45% Signal-Sense-Command (SSC):** engineering, secure orchestration, build and continuity infrastructure.
+- **45% Project COMMON GROUND (PCG):** independent research, ethics, governance, education and public-interest collaboration.
 - **10% Revenue Foundry (RF):** separate commercial validation and offer-development work.
-- **10% shared reserve:** independent verification, common infrastructure, cross-project coordination and contingency.
 
-The four allocations sum to 100%. The reserve is not a fifth project and is not to be silently reassigned to SSC, PCG or RF. Where platform quotas cannot enforce or measure these targets, reports must state that limitation rather than claim compliance.
+The three allocations sum to 100%. There is no separate reserve bucket. Where platform quotas cannot enforce or measure these targets, reports must state that limitation rather than claim compliance.
 
 ## Relationship to the co-equal 50/50 principle
 
-SSC and PCG remain independent and co-equal. Each receives 40% of total planned work, which is an equal 50/50 division of their combined 80% work pool. RF remains separately bounded at 10%, and the shared reserve remains separately bounded at 10%. This allocation does not merge project governance, repositories, funds, intellectual property or decision rights.
+SSC and PCG remain independent and co-equal. Each receives 45% of total planned work, preserving equal co-equal capacity. Together they account for 90%; RF remains separately bounded at 10%. This allocation does not merge project governance, repositories, funds, intellectual property or decision rights.
 
 ## AURORA
 
