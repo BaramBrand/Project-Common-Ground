@@ -27,10 +27,9 @@ REQUIRED_PHRASES = {
     ),
     "index.html": (
         "Skip to main content",
-        "40% Signal-Sense-Command (SSC)",
-        "40% Project COMMON GROUND (PCG)",
+        "45% Signal-Sense-Command (SSC)",
+        "45% Project COMMON GROUND (PCG)",
         "10% Revenue Foundry (RF)",
-        "10% shared reserve",
         "50% of the combined 80% SSC/PCG work pool",
         "not yet instrumented or enforceably allocated",
         ":focus-visible",
