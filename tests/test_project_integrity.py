@@ -66,14 +66,14 @@ class ProjectIntegrityTests(unittest.TestCase):
             errors = validate_repository(root)
             self.assertTrue(any("OPERATING-CAPACITY.md" in error for error in errors))
 
-    def test_capacity_allocation_is_40_40_10_10_and_partners_are_equal(self):
+    def test_capacity_allocation_is_45_45_10_and_partners_are_equal(self):
         import re
         content = (self.root / "OPERATING-CAPACITY.md").read_text(encoding="utf-8")
         values = [int(v) for v in re.findall(r"(?m)^- \*\*(\d+)%", content)]
-        self.assertEqual(values, [40, 40, 10, 10])
+        self.assertEqual(values, [45, 45, 10])
         self.assertEqual(sum(values), 100)
         self.assertEqual(values[0], values[1])
-        self.assertIn("combined 80% work pool", content)
+        self.assertIn("combined 90% SSC/PCG work allocation", content)
         self.assertIn("paper/simulation-only", content)
 
     def test_homepage_has_skip_link_and_visible_keyboard_focus(self):
@@ -92,13 +92,15 @@ class ProjectIntegrityTests(unittest.TestCase):
     def test_homepage_states_coordinated_allocation_and_equal_partner_split(self):
         html = (self.root / "index.html").read_text(encoding="utf-8")
         for phrase in (
-            "40% Signal-Sense-Command (SSC)",
-            "40% Project COMMON GROUND (PCG)",
+            "45% Signal-Sense-Command (SSC)",
+            "45% Project COMMON GROUND (PCG)",
             "10% Revenue Foundry (RF)",
-            "50% of the combined 80% SSC/PCG work pool",
+            "50% of the combined 90% SSC/PCG work allocation",
             "not yet instrumented or enforceably allocated",
         ):
             self.assertIn(phrase, html)
+        self.assertNotIn("10% shared reserve", html)
+        self.assertNotIn("40% Signal-Sense-Command (SSC)", html)
         self.assertNotIn("50/50 capacity target", html)
 
 
