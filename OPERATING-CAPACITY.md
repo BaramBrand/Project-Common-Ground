@@ -15,7 +15,7 @@ The three allocations sum to 100%. There is no separate reserve bucket. Where pl
 
 ## Relationship to the co-equal 50/50 principle
 
-SSC and PCG remain independent and co-equal. Each receives 45% of total planned work, preserving equal co-equal capacity. Together they account for 90%; RF remains separately bounded at 10%. This allocation does not merge project governance, repositories, funds, intellectual property or decision rights.
+SSC and PCG remain independent and co-equal. Each receives 45% of total planned work, preserving equal co-equal capacity. Together they account for the combined 90% SSC/PCG work allocation; RF remains separately bounded at 10%. This allocation does not merge project governance, repositories, funds, intellectual property or decision rights.
 
 ## AURORA
 
