@@ -19,11 +19,10 @@ REQUIRED_PHRASES = {
     "ROADMAP.md": ("Proposed founding roadmap", "human stewardship", "intended work"),
     "CONTRIBUTING.md": ("Participation is voluntary", "Do not submit credentials", "Sources"),
     "OPERATING-CAPACITY.md": (
-        "40% Signal-Sense-Command (SSC)",
-        "40% Project COMMON GROUND (PCG)",
+        "45% Signal-Sense-Command (SSC)",
+        "45% Project COMMON GROUND (PCG)",
         "10% Revenue Foundry (RF)",
-        "10% shared reserve",
-        "combined 80% work pool",
+        "combined 90% SSC/PCG work allocation",
         "AURORA remains a research and paper/simulation-only subsystem within SSC",
     ),
     "index.html": (
