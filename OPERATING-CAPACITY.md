@@ -31,4 +31,4 @@ AURORA remains a research and paper/simulation-only subsystem within SSC. It is 
 
 ## Measurement and review
 
-Record the planning target separately from actual effort, runner minutes, model usage, shared-reserve use and deliverables. Review the target at each production checkpoint. If capacity cannot be measured or enforced, disclose the gap. Never describe this target as guaranteed compute, agent-hours, funds or actual resource consumption.
+Record the planning target separately from actual effort, runner minutes, model usage and deliverables. Review the target at each production checkpoint. If capacity cannot be measured or enforced, disclose the gap. Never describe this target as guaranteed compute, agent-hours, funds or actual resource consumption.
